@@ -1,0 +1,12 @@
+{
+  "name": "dexevo-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DexEVO — браузерная игра-шахта (статический сайт для GitHub Pages)",
+  "scripts": {
+    "test": "node tests/smoke.mjs && node tests/dom.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
